@@ -1,8 +1,3 @@
 # c-crypto-intermediate-6227
 
-AI README generation failed.
-
-## Main File
-```
-src/main.c
-```
+This repository contains boilerplate code for c-crypto-intermediate-6227.

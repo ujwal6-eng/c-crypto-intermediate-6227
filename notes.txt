@@ -1,1 +1,7 @@
-Sample notes for c-crypto-intermediate-6227.
+C Cryptography Intermediate - Security Engineering Notes
+===========================================================
+
+- Pure C standard implementation (C99 / C11).
+- Zero external cryptography libraries required (no OpenSSL dependency).
+- Implements RFC-standard test vectors for SHA-256, HMAC, AES-128, ChaCha20, Base64.
+- Includes timing side-channel mitigation helpers (constant-time memory compare).
